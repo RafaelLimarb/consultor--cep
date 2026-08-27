@@ -32,7 +32,7 @@ while True:
     print("\n=== Consulta de CEP ===")
     print("1 - Buscar um CEP")
     print("2 - Ver histórico de buscas")
-    print("3 - Sair")
+    print("3 - Salvar histórico em arquivo")
     print("4 - Sair")
     opcao = input("Escolha uma opção: ")
 
@@ -60,5 +60,5 @@ while True:
     elif opcao == "4":
         print("Até logo!")
         break
-    else
+    else:
         print("Opção inválida.")
